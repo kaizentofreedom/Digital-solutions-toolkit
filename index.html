@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple, accessible website starter for community clubs and small organisations.">
+  <title>ClubKit — Community Club Website</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="ClubKit home"><span class="brand-mark">C</span> ClubKit</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#events">Events</a><a href="#join">Get involved</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <p class="eyebrow">YOUR COMMUNITY. YOUR CLUB.</p>
+      <h1>A place to belong<br><span>and grow together.</span></h1>
+      <p class="hero-copy">A clean, welcoming starting point for clubs, community groups and local organisations.</p>
+      <a class="button" href="#join">Get in touch</a>
+    </section>
+
+    <section class="intro section" id="about">
+      <div><p class="eyebrow">ABOUT US</p><h2>Good things happen when people come together.</h2></div>
+      <p>Use this space to introduce your organisation, explain what you do and help new visitors understand how they can take part. Replace this sample copy with your club's own story.</p>
+    </section>
+
+    <section class="events section" id="events">
+      <div class="section-heading"><div><p class="eyebrow">WHAT'S ON</p><h2>Upcoming events</h2></div>
+        <label class="filter-label" for="event-filter">Show
+          <select id="event-filter"><option value="all">All events</option><option value="training">Training</option><option value="community">Community</option></select>
+        </label>
+      </div>
+      <div class="event-grid" id="event-list">
+        <article class="event-card" data-type="training"><p class="event-date">MON · 18:00</p><h3>Weekly training</h3><p>A regular session for members of all experience levels.</p><span class="tag">Training</span></article>
+        <article class="event-card" data-type="community"><p class="event-date">SAT · 11:00</p><h3>Community open day</h3><p>Meet the team, ask questions and find out how to get involved.</p><span class="tag">Community</span></article>
+        <article class="event-card" data-type="training"><p class="event-date">WED · 17:30</p><h3>Beginner session</h3><p>A relaxed introduction for anyone who wants to give it a try.</p><span class="tag">Training</span></article>
+      </div>
+      <p class="small-note">Demo content: replace event names, dates and details before publishing.</p>
+    </section>
+
+    <section class="join section" id="join">
+      <div><p class="eyebrow">COME SAY HELLO</p><h2>There's room for you here.</h2><p>Interested in joining, volunteering or collaborating? Send the organisation a message.</p></div>
+      <a class="button button-light" href="mailto:hello@example.org?subject=Hello%20ClubKit">Email the team</a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>© <span id="year"></span> Your Organisation</span><span>Built with ClubKit · Replace this footer with your details</span></footer>
+</body>
+</html>
